@@ -1,0 +1,13 @@
+streamlit
+pandas
+numpy
+joblib
+scikit-learn==1.6.1
+imbalanced-learn
+catboost
+matplotlib
+seaborn
+plotly
+streamlit-option-menu
+shap
+
